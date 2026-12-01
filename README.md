@@ -4,8 +4,9 @@
 
 สร้างและปรับโมเดลกระทงไทยจากข้อความหรือภาพอ้างอิง รองรับ Blender, GLB และ Three.js พร้อมตรวจรูปทรงและไฟล์ส่งออก
 
-- Version 3.2.0 · Catalog status Ready
-- [Installable ZIP](https://github.com/codelv8-org/skill-thai-krathong-3d/releases/download/v3.2.0/thai-krathong-3d-3.2.0.zip) · [SHA-256](https://github.com/codelv8-org/skill-thai-krathong-3d/releases/download/v3.2.0/thai-krathong-3d-3.2.0.zip.sha256)
+- Version 3.2.1 · Catalog status Ready
+- Packaging patch: Codex paths now match the catalog; skill files are unchanged from v3.2.0.
+- [Installable ZIP](https://github.com/codelv8-org/skill-thai-krathong-3d/releases/download/v3.2.1/thai-krathong-3d-3.2.1.zip) · [SHA-256](https://github.com/codelv8-org/skill-thai-krathong-3d/releases/download/v3.2.1/thai-krathong-3d-3.2.1.zip.sha256)
 - [Skill instructions](skills/thai-krathong-3d/SKILL.md) · [Original catalog source](https://github.com/codelv8-org/skills/tree/aeacb00152863d9fd89a0d80d8a8be84fccc55b2/skills/thai-krathong-3d)
 
 
@@ -17,7 +18,7 @@ Extract the ZIP and copy the entire thai-krathong-3d folder to the relevant skil
 | --- | --- | --- |
 | antigravity | .agent/skills | ~/.gemini/config/skills |
 | claude-code | .claude/skills | ~/.claude/skills |
-| codex | .agents/skills | ~/.agents/skills |
+| codex | .codex/skills | ~/.codex/skills |
 
 Start a new session in the target workspace. Check the skill instructions for optional runtimes, assets, and version requirements.
 
